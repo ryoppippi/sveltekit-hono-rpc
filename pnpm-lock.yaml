@@ -21,15 +21,15 @@ importers:
   apps/hono:
     dependencies:
       hono:
-        specifier: ^4.13.17
-        version: 4.13.18
+        specifier: ^5.0.0
+        version: 5.0.1
     devDependencies:
       '@cloudflare/workers-types':
         specifier: ^4.20260207.0
         version: 4.20260212.0
       '@hono/zod-validator':
         specifier: ^0.7.2
-        version: 0.7.2(hono@4.13.18)(zod@4.6.6)
+        version: 0.7.2(hono@5.0.1)(zod@4.6.6)
       wrangler:
         specifier: ^4.24.3
         version: 4.59.1(@cloudflare/workers-types@4.20260212.0)
@@ -1083,9 +1083,9 @@ packages:
   glob-to-regexp@0.4.1:
     resolution: {integrity: sha512-lkX1HJXwyMcprw/5YUZc2s7DrpAiHB21/V+E1rHUrVNokkvB6bqMzT0VfV6/86ZNabt1k14YOIaT7nDvOX3Iiw==}
 
-  hono@4.13.18:
-    resolution: {integrity: sha512-H9q/E1XizaWstJxUW881dmLxEj+t/TrGGnyxINkm4+sK0qUwsMtFdo2BWI9Vs3cIS19MU6b6iCijoUoEf4f3DA==}
-    engines: {node: '>=16.9.0'}
+  hono@5.0.1:
+    resolution: {integrity: sha512-siurwv4W+0FS3eK2HSrvq01HB3HPC4dQCKtjiKVArZfCFgZldKjAqjrSJwjGTFY3oDjOrholT29hcV/VzMiiWw==}
+    engines: {node: '>=22.12.0'}
 
   is-reference@3.0.3:
     resolution: {integrity: sha512-ixkJoqQvAP88E6wLydLGGqCJsrFUnqoH6HnaczB8XmDH1oaWU+xxdptvikTgaEhtZ53Ky6YXiBuUI2WXLMCwjw==}
@@ -1660,9 +1660,9 @@ snapshots:
       '@hapi/hoek': 9.3.0
     optional: true
 
-  '@hono/zod-validator@0.7.2(hono@4.13.18)(zod@4.6.6)':
+  '@hono/zod-validator@0.7.2(hono@5.0.1)(zod@4.6.6)':
     dependencies:
-      hono: 4.13.18
+      hono: 5.0.1
       zod: 4.6.6
 
   '@img/colour@1.1.0': {}
@@ -2182,7 +2182,7 @@ snapshots:
 
   glob-to-regexp@0.4.1: {}
 
-  hono@4.13.18: {}
+  hono@5.0.1: {}
 
   is-reference@3.0.3:
     dependencies:
